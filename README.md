@@ -20,7 +20,7 @@ npm ci
 
 ## Correr la aplicación
 
-Antes de correr la aplicación tenga en cuenta que este solo es el backend del proyecto **MascotaFeliz** esto solo desplegará una Full REST API con los endpoints necesarios para interactuar con el sistema y la base de datos en **MongoDB**. Para poder visualizar el proyecto por completo por favor dirijase a el repositorio correspondiente al [frontend de MascotaFeliz](https://github.com/jhonjab19/mascota-feliz-frontend) para más información.
+Antes de correr la aplicación tenga en cuenta que este solo es el backend del proyecto **MascotaFeliz** esto solo desplegará una Full REST API con los endpoints necesarios para interactuar con el sistema y la base de datos en **MongoDB**. Para poder visualizar el proyecto por completo por favor dirijase a el repositorio correspondiente al [frontend de MascotaFeliz](https://github.com/jaigarbu/mascota-feliz-frontend-main) para más información.
 
 Si la recomendación anterior está resuelta entonces pruebe ejecutar:
 
